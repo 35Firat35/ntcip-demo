@@ -2,6 +2,7 @@ import socket
 import threading
 import json
 import time
+# test sync
 
 CTRL_HOST = "127.0.0.1"
 CTRL_PORT = 5000      # controller listens for SET commands here
