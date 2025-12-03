@@ -58,7 +58,7 @@ Conflicting signals between phases
 This demonstrates real-world safety risks and
 cross-modal cascading failures in transportation systems.
 
-▶️ How to Run
+How to Run
 
 Open three terminals:
 
